@@ -2,7 +2,7 @@
 
 以吳均〈與宋元思書〉為教材的第一人稱 Three.js 互動閱讀遊戲，供國中學生在平板或電腦上個別遊玩。
 
-[開啟遊戲](https://fuchun-ink-reading-20261205.raining200263.chatgpt.site/)
+[開啟遊戲](https://raining200263-web.github.io/fuchun-ink-reading/)
 
 ## 使用方式
 
